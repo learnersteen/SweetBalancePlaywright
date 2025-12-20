@@ -1,0 +1,28 @@
+{
+  "name": "sweetbalance_playwrightproject",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+  "LaunchPageTest": "cucumber-js features/LaunchPage --format html:reports/launchpage-report.html --format json:reports/launchpage-report.json"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@cucumber/cucumber": "^12.4.0",
+    "@playwright/test": "^1.57.0",
+    "@types/node": "^24.10.1",
+    "allure-commandline": "^2.36.0",
+    "allure-cucumberjs": "^3.4.3",
+    "allure-js-commons": "^3.4.3",
+    "allure-playwright": "^3.4.3",
+    "cucumberjs-allure-reporter": "github:allure-framework/allure-cucumberjs",
+    "playwright-bdd": "^8.4.2"
+  },
+  "dependencies": {
+    "moment-timezone": "^0.6.0",
+    "winston": "^3.19.0"
+  }
+}

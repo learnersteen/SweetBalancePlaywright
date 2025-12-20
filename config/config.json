@@ -1,0 +1,9 @@
+{
+  "baseUrl": "https://sweet-balance-test-env-3-numpyninjadiabe.replit.app/FirstPage",
+  "defaultBrowser": "chromium",
+  "timeout": 30000,
+  "use": {
+    "headless": false,
+    "viewport": null
+  }
+}

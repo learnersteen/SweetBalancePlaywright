@@ -1,0 +1,36 @@
+trigger:
+  branches:
+    include:
+      - main  # run pipeline on commits to main
+
+pool:
+  vmImage: 'ubuntu-latest'
+
+steps:
+  # Install Node.js
+  - task: NodeTool@0
+    inputs:
+      versionSpec: '18.x'
+    displayName: 'Install Node.js'
+
+  # Install dependencies
+  - script: npm install
+    displayName: 'Install npm dependencies'
+
+  # Run Cucumber tests
+  - script: npm run LaunchPageTest
+    displayName: 'Run LaunchPage Cucumber Tests'
+
+  # Publish test results
+  - task: PublishTestResults@2
+    inputs:
+      testResultsFiles: '**/reports/launchpage-report.json'
+      testRunTitle: 'LaunchPage Cucumber Tests'
+      mergeTestResults: true
+
+  # Publish HTML report as artifact
+  - task: PublishBuildArtifacts@1
+    inputs:
+      PathtoPublish: 'reports'
+      ArtifactName: 'LaunchPageReport'
+      publishLocation: 'Container'
