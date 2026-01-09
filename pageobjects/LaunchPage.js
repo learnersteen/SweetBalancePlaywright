@@ -10,17 +10,32 @@ class LaunchPage {
   
     }
 
+    // async launchUrl(url = config.baseUrl) {
+    //     for (let attempt = 0; attempt < 3; attempt++) {
+    //         try {
+    //             await this.page.goto(url, { waitUntil: 'load', timeout: 120000 });
+    //             break;
+    //         } catch (err) {
+    //             console.warn(`Navigation attempt ${attempt + 1} failed: ${err.message}`);
+    //             if (attempt === 2) throw err;
+    //         }
+    //     }
+    // }
+
     async launchUrl(url = config.baseUrl) {
-        for (let attempt = 0; attempt < 3; attempt++) {
-            try {
-                await this.page.goto(url, { waitUntil: 'load', timeout: 120000 });
-                break;
-            } catch (err) {
-                console.warn(`Navigation attempt ${attempt + 1} failed: ${err.message}`);
-                if (attempt === 2) throw err;
-            }
-        }
-    }
+  // Navigate only if not already on the page
+  if (this.page.url() !== url) {
+    await this.page.goto(url, {
+      waitUntil: 'domcontentloaded', // MUCH safer
+      timeout: 60000
+    });
+  }
+
+  // Ensure critical element is visible (app ready)
+  await expect(
+    this.page.getByText('SweetBalance', { exact: true })
+  ).toBeVisible({ timeout: 10000 });
+}
     async validateAppName() {
         const appName  = this.page.getByText('SweetBalance', { exact: true });
         await expect(appName).toBeVisible();         // keep the visibility check
@@ -200,6 +215,7 @@ async validatePageLoadTime(maxTimeSec) {
     async validateSectionSubText() {
         await expect(this.sectionSubText).toBeVisible();
     }
+
 
 
 

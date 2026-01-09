@@ -748,3 +748,227 @@
 2025-12-20 11:41:34 [INFO] Clicked Check Your Risk Button
 2025-12-20 11:41:34 [INFO] Diabetes Risk Analyzer dialog Box displayed
 2025-12-20 11:41:36 [INFO] Page loaded within 3 seconds
+2025-12-20 13:24:44 [INFO] Validating app name: SweetBalance
+2025-12-20 13:24:47 [INFO] Validating text: Our Terms of Service and Privacy Policy have recently been updated
+2025-12-20 13:24:50 [INFO] Validating heading: Smart Diabetes Tracking Powered by AI
+2025-12-20 13:24:52 [INFO] Validating text: Comprehensive Diabetes Management Tools
+2025-12-20 13:24:55 [INFO] Validating section: Take control of your diabetes today
+2025-12-20 13:24:57 [INFO] Validating text: Join our community of successful members
+2025-12-20 13:25:00 [INFO] Validating button text: Start Today
+2025-12-20 13:25:03 [INFO] Validating button text: Check Your Risk
+2025-12-20 13:25:05 [INFO] Validating card title: Health Tracking
+2025-12-20 13:25:08 [INFO] Validating card title: Nutrition & Exercise
+2025-12-20 13:25:10 [INFO] Validating card title: Smart Insights
+2025-12-20 13:25:13 [INFO] Validating card "Health Tracking" with text "Monitor glucose levels, medication, and vital statistics"
+2025-12-20 13:25:15 [INFO] Validating card "Health Tracking" with text "Easy logging of daily readings"
+2025-12-20 13:25:17 [INFO] Validating card "Health Tracking" with text "Visualize trends over time"
+2025-12-20 13:25:22 [INFO] Validating card "Health Tracking" with text "Set personalized targets"
+2025-12-20 13:25:26 [INFO] Validating card "Nutrition & Exercise" with text "Balance diet and physical activity for optimal control"
+2025-12-20 13:25:28 [INFO] Validating card "Nutrition & Exercise" with text "Carb counting tools"
+2025-12-20 13:25:30 [INFO] Validating card "Nutrition & Exercise" with text "Customized exercise plans"
+2025-12-20 13:25:33 [INFO] Validating card "Nutrition & Exercise" with text "Meal suggestions based on readings"
+2025-12-20 13:25:35 [INFO] Validating card "Smart Insights" with text "Get personalized guidance based on your data"
+2025-12-20 13:25:37 [INFO] Validating card "Smart Insights" with text "Pattern detection algorithms"
+2025-12-20 13:25:40 [INFO] Validating card "Smart Insights" with text "Early warning notifications"
+2025-12-20 13:25:42 [INFO] Validating card "Smart Insights" with text "Actionable recommendations"
+2025-12-20 13:25:45 [INFO] Validating icon "heart" in card "Health Tracking"
+2025-12-20 13:25:47 [INFO] Validating icon "activity" in card "Nutrition & Exercise"
+2025-12-20 13:25:50 [INFO] Validating icon "clock" in card "Smart Insights"
+2025-12-20 13:25:52 [INFO] Validating testimonial "James D."
+2025-12-20 13:25:55 [INFO] Validating testimonial "Maria L."
+2025-12-20 13:25:57 [INFO] Validating testimonial "Robert T."
+2025-12-20 13:26:00 [INFO] Validating 5 yellow stars above text: "Join our community of successful members"
+2025-12-20 13:26:03 [INFO] Validation completed for user "James D."
+2025-12-20 13:26:03 [INFO] Validating that user "James D." has 5 stars
+2025-12-20 13:26:05 [INFO] Validation completed for user "Maria L."
+2025-12-20 13:26:05 [INFO] Validating that user "Maria L." has 5 stars
+2025-12-20 13:26:07 [INFO] Validation completed for user "Robert T."
+2025-12-20 13:26:07 [INFO] Validating that user "Robert T." has 5 stars
+2025-12-20 13:26:10 [INFO] Clicked "Start Today" button
+2025-12-20 13:26:10 [INFO] Welcome Back page validated
+2025-12-20 13:26:12 [INFO] Login link "Login" is visible and enabled
+2025-12-20 13:26:15 [INFO] Clicked Login button
+2025-12-20 13:26:15 [INFO] Welcome Back page validated
+2025-12-20 13:26:17 [INFO] Clicked Check Your Risk Button
+2025-12-20 13:26:17 [INFO] Diabetes Risk Analyzer dialog Box displayed
+2025-12-20 13:26:19 [INFO] Page loaded within 3 seconds
+2025-12-20 14:45:50 [INFO] Validating app name: SweetBalance
+2025-12-20 14:45:53 [INFO] Validating heading: Smart Diabetes Tracking Powered by AI
+2025-12-20 14:45:55 [INFO] Validating text: Comprehensive Diabetes Management Tools
+2025-12-20 14:45:57 [INFO] Validating section: Take control of your diabetes today
+2025-12-20 14:45:58 [INFO] Validating text: Join our community of successful members
+2025-12-27 19:32:20 [INFO] Validating app name: SweetBalance
+2026-01-06 15:30:52 [INFO] Validating app name: SweetBalance
+2026-01-06 15:30:55 [INFO] Validating text: Our Terms of Service and Privacy Policy have recently been updated
+2026-01-06 15:30:58 [INFO] Validating heading: Smart Diabetes Tracking Powered by AI
+2026-01-06 15:31:00 [INFO] Validating text: Comprehensive Diabetes Management Tools
+2026-01-06 15:31:02 [INFO] Validating section: Take control of your diabetes today
+2026-01-06 15:31:05 [INFO] Validating text: Join our community of successful members
+2026-01-06 15:31:07 [INFO] Validating button text: Start Today
+2026-01-06 15:31:10 [INFO] Validating button text: Check Your Risk
+2026-01-06 15:31:12 [INFO] Validating card title: Health Tracking
+2026-01-06 15:31:16 [INFO] Validating card title: Nutrition & Exercise
+2026-01-06 15:31:19 [INFO] Validating card title: Smart Insights
+2026-01-06 15:31:21 [INFO] Validating card "Health Tracking" with text "Monitor glucose levels, medication, and vital statistics"
+2026-01-06 15:31:26 [INFO] Validating card "Health Tracking" with text "Easy logging of daily readings"
+2026-01-06 15:31:30 [INFO] Validating card "Health Tracking" with text "Visualize trends over time"
+2026-01-06 15:31:32 [INFO] Validating card "Health Tracking" with text "Set personalized targets"
+2026-01-06 15:31:35 [INFO] Validating card "Nutrition & Exercise" with text "Balance diet and physical activity for optimal control"
+2026-01-06 15:31:39 [INFO] Validating card "Nutrition & Exercise" with text "Carb counting tools"
+2026-01-06 15:31:41 [INFO] Validating card "Nutrition & Exercise" with text "Customized exercise plans"
+2026-01-06 15:31:43 [INFO] Validating card "Nutrition & Exercise" with text "Meal suggestions based on readings"
+2026-01-06 15:31:46 [INFO] Validating card "Smart Insights" with text "Get personalized guidance based on your data"
+2026-01-06 15:31:48 [INFO] Validating card "Smart Insights" with text "Pattern detection algorithms"
+2026-01-06 15:31:50 [INFO] Validating card "Smart Insights" with text "Early warning notifications"
+2026-01-06 15:31:52 [INFO] Validating card "Smart Insights" with text "Actionable recommendations"
+2026-01-06 15:31:55 [INFO] Validating icon "heart" in card "Health Tracking"
+2026-01-06 15:31:57 [INFO] Validating icon "activity" in card "Nutrition & Exercise"
+2026-01-06 15:31:59 [INFO] Validating icon "clock" in card "Smart Insights"
+2026-01-06 15:32:01 [INFO] Validating testimonial "James D."
+2026-01-06 15:32:03 [INFO] Validating testimonial "Maria L."
+2026-01-06 15:32:05 [INFO] Validating testimonial "Robert T."
+2026-01-06 15:32:08 [INFO] Validating 5 yellow stars above text: "Join our community of successful members"
+2026-01-06 15:32:10 [INFO] Validation completed for user "James D."
+2026-01-06 15:32:10 [INFO] Validating that user "James D." has 5 stars
+2026-01-06 15:32:12 [INFO] Validation completed for user "Maria L."
+2026-01-06 15:32:12 [INFO] Validating that user "Maria L." has 5 stars
+2026-01-06 15:32:13 [INFO] Validation completed for user "Robert T."
+2026-01-06 15:32:13 [INFO] Validating that user "Robert T." has 5 stars
+2026-01-06 15:32:17 [INFO] Clicked "Start Today" button
+2026-01-06 15:32:17 [INFO] Welcome Back page validated
+2026-01-06 15:32:19 [INFO] Login link "Login" is visible and enabled
+2026-01-06 15:32:24 [INFO] Clicked Login button
+2026-01-06 15:32:24 [INFO] Welcome Back page validated
+2026-01-06 15:32:26 [INFO] Clicked Check Your Risk Button
+2026-01-06 15:32:26 [INFO] Diabetes Risk Analyzer dialog Box displayed
+2026-01-06 15:32:28 [INFO] Page loaded within 3 seconds
+2026-01-08 22:15:07 [INFO] Validating app name: SweetBalance
+2026-01-08 22:15:09 [INFO] Validating text: Our Terms of Service and Privacy Policy have recently been updated
+2026-01-08 22:15:11 [INFO] Validating heading: Smart Diabetes Tracking Powered by AI
+2026-01-08 22:15:14 [INFO] Validating text: Comprehensive Diabetes Management Tools
+2026-01-08 22:15:16 [INFO] Validating section: Take control of your diabetes today
+2026-01-08 22:15:18 [INFO] Validating text: Join our community of successful members
+2026-01-08 22:15:20 [INFO] Validating button text: Start Today
+2026-01-08 22:15:22 [INFO] Validating button text: Check Your Risk
+2026-01-08 22:15:24 [INFO] Validating card title: Health Tracking
+2026-01-08 22:15:34 [INFO] Validating card title: Nutrition & Exercise
+2026-01-08 22:16:17 [INFO] Validating card "Health Tracking" with text "Monitor glucose levels, medication, and vital statistics"
+2026-01-08 22:16:20 [INFO] Validating card "Health Tracking" with text "Easy logging of daily readings"
+2026-01-08 22:16:21 [INFO] Validating card "Health Tracking" with text "Visualize trends over time"
+2026-01-08 22:16:23 [INFO] Validating card "Health Tracking" with text "Set personalized targets"
+2026-01-08 22:16:25 [INFO] Validating card "Nutrition & Exercise" with text "Balance diet and physical activity for optimal control"
+2026-01-08 22:16:28 [INFO] Validating card "Nutrition & Exercise" with text "Carb counting tools"
+2026-01-08 22:16:31 [INFO] Validating card "Nutrition & Exercise" with text "Customized exercise plans"
+2026-01-08 22:16:33 [INFO] Validating card "Nutrition & Exercise" with text "Meal suggestions based on readings"
+2026-01-08 22:16:35 [INFO] Validating card "Smart Insights" with text "Get personalized guidance based on your data"
+2026-01-08 22:16:36 [INFO] Validating card "Smart Insights" with text "Pattern detection algorithms"
+2026-01-08 22:16:40 [INFO] Validating card "Smart Insights" with text "Early warning notifications"
+2026-01-08 22:16:42 [INFO] Validating card "Smart Insights" with text "Actionable recommendations"
+2026-01-08 22:16:46 [INFO] Validating icon "heart" in card "Health Tracking"
+2026-01-08 22:16:48 [INFO] Validating icon "activity" in card "Nutrition & Exercise"
+2026-01-08 22:16:51 [INFO] Validating icon "clock" in card "Smart Insights"
+2026-01-08 22:16:53 [INFO] Validating testimonial "James D."
+2026-01-08 22:16:55 [INFO] Validating testimonial "Maria L."
+2026-01-08 22:16:57 [INFO] Validating testimonial "Robert T."
+2026-01-08 22:17:00 [INFO] Validating 5 yellow stars above text: "Join our community of successful members"
+2026-01-08 22:17:02 [INFO] Validation completed for user "James D."
+2026-01-08 22:17:02 [INFO] Validating that user "James D." has 5 stars
+2026-01-08 22:17:07 [INFO] Validation completed for user "Maria L."
+2026-01-08 22:17:07 [INFO] Validating that user "Maria L." has 5 stars
+2026-01-08 22:17:09 [INFO] Validation completed for user "Robert T."
+2026-01-08 22:17:09 [INFO] Validating that user "Robert T." has 5 stars
+2026-01-08 22:17:14 [INFO] Clicked "Start Today" button
+2026-01-08 22:17:14 [INFO] Welcome Back page validated
+2026-01-08 22:17:20 [INFO] Login link "Login" is visible and enabled
+2026-01-08 22:17:24 [INFO] Clicked Login button
+2026-01-08 22:17:25 [INFO] Welcome Back page validated
+2026-01-08 22:17:36 [INFO] Clicked Check Your Risk Button
+2026-01-08 22:17:36 [INFO] Diabetes Risk Analyzer dialog Box displayed
+2026-01-08 22:17:44 [INFO] Page loaded within 3 seconds
+2026-01-08 22:32:30 [INFO] Validating app name: SweetBalance
+2026-01-08 22:32:35 [INFO] Validating text: Our Terms of Service and Privacy Policy have recently been updated
+2026-01-08 22:32:37 [INFO] Validating heading: Smart Diabetes Tracking Powered by AI
+2026-01-08 22:32:39 [INFO] Validating text: Comprehensive Diabetes Management Tools
+2026-01-08 22:32:40 [INFO] Validating section: Take control of your diabetes today
+2026-01-08 22:32:42 [INFO] Validating text: Join our community of successful members
+2026-01-08 22:32:44 [INFO] Validating button text: Start Today
+2026-01-08 22:32:46 [INFO] Validating button text: Check Your Risk
+2026-01-08 22:32:51 [INFO] Validating card title: Health Tracking
+2026-01-08 22:32:56 [INFO] Validating card title: Nutrition & Exercise
+2026-01-08 22:33:00 [INFO] Validating card title: Smart Insights
+2026-01-08 22:33:16 [INFO] Validating card "Health Tracking" with text "Monitor glucose levels, medication, and vital statistics"
+2026-01-08 22:33:25 [INFO] Validating card "Health Tracking" with text "Easy logging of daily readings"
+2026-01-08 22:33:35 [INFO] Validating card "Health Tracking" with text "Visualize trends over time"
+2026-01-08 22:33:45 [INFO] Validating card "Health Tracking" with text "Set personalized targets"
+2026-01-08 22:33:47 [INFO] Validating card "Nutrition & Exercise" with text "Balance diet and physical activity for optimal control"
+2026-01-08 22:33:49 [INFO] Validating card "Nutrition & Exercise" with text "Carb counting tools"
+2026-01-08 22:33:51 [INFO] Validating card "Nutrition & Exercise" with text "Customized exercise plans"
+2026-01-08 22:33:53 [INFO] Validating card "Nutrition & Exercise" with text "Meal suggestions based on readings"
+2026-01-08 22:33:54 [INFO] Validating card "Smart Insights" with text "Get personalized guidance based on your data"
+2026-01-08 22:33:56 [INFO] Validating card "Smart Insights" with text "Pattern detection algorithms"
+2026-01-08 22:34:02 [INFO] Validating card "Smart Insights" with text "Early warning notifications"
+2026-01-08 22:34:10 [INFO] Validating card "Smart Insights" with text "Actionable recommendations"
+2026-01-08 22:34:48 [INFO] Validating icon "activity" in card "Nutrition & Exercise"
+2026-01-08 22:34:50 [INFO] Validating icon "clock" in card "Smart Insights"
+2026-01-08 22:34:52 [INFO] Validating testimonial "James D."
+2026-01-08 22:34:54 [INFO] Validating testimonial "Maria L."
+2026-01-08 22:34:56 [INFO] Validating testimonial "Robert T."
+2026-01-08 22:35:06 [INFO] Validating 5 yellow stars above text: "Join our community of successful members"
+2026-01-08 22:35:15 [INFO] Validation completed for user "James D."
+2026-01-08 22:35:15 [INFO] Validating that user "James D." has 5 stars
+2026-01-08 22:35:21 [INFO] Validation completed for user "Maria L."
+2026-01-08 22:35:21 [INFO] Validating that user "Maria L." has 5 stars
+2026-01-08 22:35:25 [INFO] Validation completed for user "Robert T."
+2026-01-08 22:35:25 [INFO] Validating that user "Robert T." has 5 stars
+2026-01-08 22:35:33 [INFO] Clicked "Start Today" button
+2026-01-08 22:35:33 [INFO] Welcome Back page validated
+2026-01-08 22:35:40 [INFO] Login link "Login" is visible and enabled
+2026-01-08 22:35:42 [INFO] Clicked Login button
+2026-01-08 22:35:42 [INFO] Welcome Back page validated
+2026-01-08 22:35:44 [INFO] Clicked Check Your Risk Button
+2026-01-08 22:35:44 [INFO] Diabetes Risk Analyzer dialog Box displayed
+2026-01-08 22:35:46 [INFO] Page loaded within 3 seconds
+2026-01-08 22:44:39 [INFO] Validating app name: SweetBalance
+2026-01-08 22:44:41 [INFO] Validating text: Our Terms of Service and Privacy Policy have recently been updated
+2026-01-08 22:44:43 [INFO] Validating heading: Smart Diabetes Tracking Powered by AI
+2026-01-08 22:44:45 [INFO] Validating text: Comprehensive Diabetes Management Tools
+2026-01-08 22:44:47 [INFO] Validating section: Take control of your diabetes today
+2026-01-08 22:44:50 [INFO] Validating text: Join our community of successful members
+2026-01-08 22:44:52 [INFO] Validating button text: Start Today
+2026-01-08 22:44:55 [INFO] Validating button text: Check Your Risk
+2026-01-08 22:44:57 [INFO] Validating card title: Health Tracking
+2026-01-08 22:44:59 [INFO] Validating card title: Nutrition & Exercise
+2026-01-08 22:45:00 [INFO] Validating card title: Smart Insights
+2026-01-08 22:45:02 [INFO] Validating card "Health Tracking" with text "Monitor glucose levels, medication, and vital statistics"
+2026-01-08 22:45:04 [INFO] Validating card "Health Tracking" with text "Easy logging of daily readings"
+2026-01-08 22:45:05 [INFO] Validating card "Health Tracking" with text "Visualize trends over time"
+2026-01-08 22:45:07 [INFO] Validating card "Health Tracking" with text "Set personalized targets"
+2026-01-08 22:45:09 [INFO] Validating card "Nutrition & Exercise" with text "Balance diet and physical activity for optimal control"
+2026-01-08 22:45:13 [INFO] Validating card "Nutrition & Exercise" with text "Carb counting tools"
+2026-01-08 22:45:14 [INFO] Validating card "Nutrition & Exercise" with text "Customized exercise plans"
+2026-01-08 22:45:16 [INFO] Validating card "Nutrition & Exercise" with text "Meal suggestions based on readings"
+2026-01-08 22:45:18 [INFO] Validating card "Smart Insights" with text "Get personalized guidance based on your data"
+2026-01-08 22:45:19 [INFO] Validating card "Smart Insights" with text "Pattern detection algorithms"
+2026-01-08 22:45:21 [INFO] Validating card "Smart Insights" with text "Early warning notifications"
+2026-01-08 22:45:23 [INFO] Validating card "Smart Insights" with text "Actionable recommendations"
+2026-01-08 22:45:24 [INFO] Validating icon "heart" in card "Health Tracking"
+2026-01-08 22:45:26 [INFO] Validating icon "activity" in card "Nutrition & Exercise"
+2026-01-08 22:45:28 [INFO] Validating icon "clock" in card "Smart Insights"
+2026-01-08 22:45:29 [INFO] Validating testimonial "James D."
+2026-01-08 22:45:31 [INFO] Validating testimonial "Maria L."
+2026-01-08 22:45:33 [INFO] Validating testimonial "Robert T."
+2026-01-08 22:45:34 [INFO] Validating 5 yellow stars above text: "Join our community of successful members"
+2026-01-08 22:45:36 [INFO] Validation completed for user "James D."
+2026-01-08 22:45:36 [INFO] Validating that user "James D." has 5 stars
+2026-01-08 22:45:37 [INFO] Validation completed for user "Maria L."
+2026-01-08 22:45:37 [INFO] Validating that user "Maria L." has 5 stars
+2026-01-08 22:45:39 [INFO] Validation completed for user "Robert T."
+2026-01-08 22:45:39 [INFO] Validating that user "Robert T." has 5 stars
+2026-01-08 22:45:41 [INFO] Clicked "Start Today" button
+2026-01-08 22:45:41 [INFO] Welcome Back page validated
+2026-01-08 22:45:43 [INFO] Login link "Login" is visible and enabled
+2026-01-08 22:45:45 [INFO] Clicked Login button
+2026-01-08 22:45:45 [INFO] Welcome Back page validated
+2026-01-08 22:45:47 [INFO] Clicked Check Your Risk Button
+2026-01-08 22:45:47 [INFO] Diabetes Risk Analyzer dialog Box displayed
+2026-01-08 22:45:49 [INFO] Page loaded within 3 seconds

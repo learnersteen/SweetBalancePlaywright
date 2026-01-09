@@ -4,13 +4,15 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-  "LaunchPageTest": "cucumber-js features/LaunchPage --format html:reports/launchpage-report.html --format json:reports/launchpage-report.json"
+    "LaunchPageTest": "cucumber-js features/LaunchPage --format html:reports/launchpage-report.html --format json:reports/launchpage-report.json"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
   "devDependencies": {
+    "@azure/identity": "^4.13.0",
+    "@azure/playwright": "^1.0.0",
     "@cucumber/cucumber": "^12.4.0",
     "@playwright/test": "^1.57.0",
     "@types/node": "^24.10.1",
